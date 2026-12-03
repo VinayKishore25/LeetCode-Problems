@@ -205,6 +205,7 @@ This is repository that saves all the codes that I have solved in LeetCode and w
 | [1025-divisor-game](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1025-divisor-game/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1688-count-of-matches-in-tournament](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2409-count-days-spent-together](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2409-count-days-spent-together/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
@@ -272,6 +273,7 @@ This is repository that saves all the codes that I have solved in LeetCode and w
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1260-shift-2d-grid](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1260-shift-2d-grid/) | Easy |
+| [1688-count-of-matches-in-tournament](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 ## Stack
 | Problem Name | Difficulty |

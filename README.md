@@ -126,6 +126,7 @@ This is repository that saves all the codes that I have solved in LeetCode and w
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3499-maximize-active-section-with-trade-i](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
@@ -275,11 +276,13 @@ This is repository that saves all the codes that I have solved in LeetCode and w
 | [1260-shift-2d-grid](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1260-shift-2d-grid/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0316-remove-duplicate-letters](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |

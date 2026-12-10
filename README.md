@@ -31,6 +31,7 @@ This is repository that saves all the codes that I have solved in LeetCode and w
 | [1882-process-tasks-using-servers](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -99,6 +100,7 @@ This is repository that saves all the codes that I have solved in LeetCode and w
 | [1357-apply-discount-every-n-orders](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3159-find-occurrences-of-an-element-in-an-array/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -280,6 +282,7 @@ This is repository that saves all the codes that I have solved in LeetCode and w
 | [1260-shift-2d-grid](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1260-shift-2d-grid/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VinayKishore25/LeetCode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
